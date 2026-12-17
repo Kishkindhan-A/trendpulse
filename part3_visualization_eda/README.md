@@ -40,3 +40,6 @@ Only country-video pairs whose first day leaves six further calendar days in the
 ## Content briefing
 
 Entertainment and Music dominate with 12,244 and 10,286 records. The median observed video appearance occurs three calendar days after publication. Day-2 presence is about 70% in GB, 66% in the US and 58% in IN. By day 7 those figures fall to about 15%, 12% and 6%, respectively, so a country-specific follow-up schedule makes more sense than a single benchmark. Views and reactions move together, but the data do not isolate what makes one video stay. This simulation includes videos that already trended and cannot estimate the chance that a new upload will make the list.
+## Reading the retention curve
+
+Day 1 is the first day a video appeared on a country's trending list. The calculation includes only videos whose first appearance leaves at least six more calendar days in that country's data. This gives every included video a chance to be observed on day 7. On day 7, 15.3% of videos in GB were on the list again, compared with 11.6% in the US and 6.1% in IN. A video can miss an earlier day and still count if it appears on day 7.
