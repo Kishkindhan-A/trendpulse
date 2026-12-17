@@ -228,3 +228,6 @@ SELECT COUNT(*) AS n,SUM(views) AS total_views,ROUND(AVG(views),4) AS average_vi
 n | total_views | average_views
 45908 | 54182088707 | 1180231.9575
 ```
+## Checking the PivotTable against SQL
+
+The PivotTable groups trending records by category and country and calculates the average views per record. I compared all 51 category-and-country averages with the MySQL query, and they agreed to four decimal places. The workbook's US record count also matched SQL at 15,968.
